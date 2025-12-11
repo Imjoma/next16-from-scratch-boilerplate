@@ -15,6 +15,7 @@
 
 </div>
 
+<image src='https://github.com/Imjoma/next16-from-scratch-boilerplate/blob/master/public/demo.png?raw=true' >
  
 
 ## Creator
