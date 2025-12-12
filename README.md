@@ -13,6 +13,8 @@
   Nexcratch or "NextJS from Scratch" is the simplest Next.js boilerplate built from scratch. It provides a clean and minimal starting point for your Next.js projects, allowing you to focus on building your application out of the box.
 </p>
 
+<p>Demo: <a href="https://nexcratch.vercel.app/">https://nexcratch.vercel.app/</a></p>
+
 </div>
 
 <image src='https://github.com/Imjoma/next16-from-scratch-boilerplate/blob/master/public/demo.png?raw=true' >
@@ -21,3 +23,4 @@
 ## Creator
 
 Built by: Jose Maria Ipio
+Date: December 11, 2025

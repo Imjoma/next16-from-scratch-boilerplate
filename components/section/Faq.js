@@ -71,20 +71,28 @@ export default function FAQSection() {
         </p>
       </div>
 
-      <div className="faq-item">
-        <h2 className="faq-question">
-          Q: I still get errors running `npm run dev` on Windows. What should I
-          do?
-        </h2>
-        <p className="muted">
-          If you encounter a `Module not found` error specifically on Windows,
-          you may need to force Next.js to use the more stable Webpack bundler
-          instead of the default Turbopack during development:
+       <div className="faq-item">
+        <h2 className="faq-question">Q: I still get errors running `npm run dev` on Windows. What should I
+          do?</h2>
+ <p className="muted">
+       To contribute your idea, such as a solution for the Windows 'Module not found' error, you should submit a Pull Request (PR) to the repository.
         </p>
-        <p className="muted mt">
-          <code className="inline-code">npm run dev -- --webpack</code>
+
+        <p className="muted">
+          1. Fork the Repository
+          <br />
+          2. Clone Your Fork 
+          <br />
+          3. Create a New Branch 
+          <br />
+          4. Make Your Changes 
+          <br />
+          5. Commit and Push
+           <br />
+          6. Fill out the PR form
         </p>
       </div>
+
     </section>
   );
 }
