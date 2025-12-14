@@ -7,7 +7,8 @@
   </a>
   <h1>Nexcratch</h1>
 
-<a href="#"><img src="https://img.shields.io/badge/NextJS-16.0.8-red" alt="Build Status"></a>
+<a href="#"><img src="https://img.shields.io/badge/NextJS-16.0.8-blue" alt="Build Status"></a>
+<a href="#"><img src="https://img.shields.io/badge/Tailwind-4.1.18-blue" alt="Build Status"></a>
 
 <p>
   Nexcratch or "NextJS from Scratch" is the simplest Next.js boilerplate built from scratch. It provides a clean and minimal starting point for your Next.js projects, allowing you to focus on building your application out of the box.
@@ -21,8 +22,7 @@
 
 ## Languages
 
- ![](https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square)
- ![](https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=for-the-badge)
+ ![](https://img.shields.io/badge/Tailwind_CSS-grey?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC)
  ![](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
  
 
